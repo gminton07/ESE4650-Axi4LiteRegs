@@ -1,0 +1,4 @@
+Running: xsim.dir/Axi4LiteRegs_tb_behav/xsimk.exe -simmode gui -wdb Axi4LiteRegs_tb_behav.wdb -simrunnum 0 -socket 53028
+Design successfully loaded
+Design Loading Memory Usage: 27940 KB (Peak: 27940 KB)
+Design Loading CPU Usage: 624 ms
